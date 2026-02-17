@@ -1,0 +1,41 @@
+{
+    "saldo": -1564.0300000000002,
+    "produtos": [
+        {
+            "id": "49d6b3c9-32d2-4a79-9982-c6e82664e2aa",
+            "nome": "Notebook ASUS Pro",
+            "preco": 2990.99,
+            "quantidade": 16
+        },
+        {
+            "id": "9ab913c2-91f2-4112-b654-c9d70cf2380d",
+            "nome": "Joystick",
+            "preco": 100.99,
+            "quantidade": 3
+        },
+        {
+            "id": "d96a266c-02f6-4889-b4fe-83a46fd35c60",
+            "nome": "Whopper BK",
+            "preco": 40.5,
+            "quantidade": 94
+        }
+    ],
+    "clientes": [
+        {
+            "id": "21727e54-2a6e-4f00-b988-422a6f6ca305",
+            "nome": "Tiago Maya",
+            "email": "tiago_maya@gmail.com",
+            "data_cadastro": "2026-02-16 23:17:52.461686"
+        }
+    ],
+    "funcionarios": [
+        {
+            "id": "ce2851dd-b59d-4823-905e-7d322c8491a8",
+            "nome": "Roberto da Silva",
+            "email": "robertodasilva@empresa.com",
+            "cargo": "Gerente",
+            "salario": 5000,
+            "ativo": true
+        }
+    ]
+}
